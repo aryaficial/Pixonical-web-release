@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<style>
+.f{animation:fl 3.6s ease-in-out infinite}.p{animation:pu 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.d{stroke-dasharray:5 7;animation:da 1.2s linear infinite}.b{animation:ba 1.3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.k{animation:bl 3s ease-in-out infinite}.s{animation:sc 3.4s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-6px)}}@keyframes pu{50%{transform:scale(.78)}}@keyframes da{to{stroke-dashoffset:-24}}
+@keyframes ba{50%{transform:scaleY(.35)}}@keyframes bl{50%{opacity:.08}}@keyframes sc{50%{transform:translateX(62px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect x="12" y="16" width="88" height="88" rx="8" stroke="#f08030" stroke-width="2" /><text x="56" y="66" fill="#f08030" font-family="system-ui,sans-serif" font-size="13" font-weight="600" text-anchor="middle">large</text><path class="d" d="M103 60H135" stroke="#f08030" stroke-width="2"/><path d="M132 53l8 7-8 7" stroke="#f08030" stroke-width="2"/><g class="p"><rect x="154" y="32" width="56" height="56" rx="8" stroke="#f08030" stroke-width="2" /><text x="182" y="65" fill="#f08030" font-family="system-ui,sans-serif" font-size="12" font-weight="600" text-anchor="middle">small</text></g></svg>

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pixonical: Every moment, a little more creative</title>
+  <meta name="description" content="Photography, video editing and creative tools. All in one place.">
+  <meta name="theme-color" content="#0c0b0d">
+  <meta property="og:title" content="Pixonical">
+  <meta property="og:description" content="Every moment, a little more creative.">
+  <meta property="og:image" content="assets/img/share.jpg">
+  <link rel="icon" href="assets/img/icon.png">
+  <link rel="preload" as="image" href="assets/img/hero-1000.webp" imagesrcset="assets/img/hero-640.webp 640w, assets/img/hero-1000.webp 1000w" imagesizes="(min-width: 960px) 430px, 90vw">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div class="glow" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"></div>
+  <header class="header">
+    <a href="#top" class="brand"><img class="logo" src="assets/img/logo.png" width="370" height="98" alt="Pixonical"></a>
+    <nav class="nav" id="nav" aria-label="Sections">
+      <a href="#about">About</a><a href="#workspace">Workspace</a><a href="#tools">Quick tools</a><a href="#how">How it works</a><a href="#privacy">Privacy</a><a href="#compatibility">Compatibility</a><a href="#download-section">Download</a>
+    </nav>
+    <a class="btn btn-primary btn-small js-download" href="https://github.com/aryaficial/pixonical-website/releases/latest/download/Pixonical.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0-4.5-4.5M12 14l4.5-4.5M5 20h14"/></svg>APK</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i></button>
+  </header>
+
+  <main>
+  <div class="hero" id="top">
+    <div class="stage">
+      <figure class="photo" id="photo">
+        <img src="assets/img/hero-1000.webp"
+             srcset="assets/img/hero-640.webp 640w, assets/img/hero-1000.webp 1000w"
+             sizes="(min-width: 960px) 430px, 90vw" width="1000" height="1500"
+             fetchpriority="high" alt="Soft pink and amber city lights glowing out of focus at night">
+        <canvas class="bokeh" aria-hidden="true"></canvas>
+        <div class="leak" aria-hidden="true"></div>
+        <div class="finder" aria-hidden="true">
+          <i></i><i></i><i></i><i></i>
+          <span class="focus"></span>
+          <span class="rec"><b></b>REC</span>
+          <span class="stamp" id="stamp"></span>
+        </div>
+        <div class="flash" aria-hidden="true"></div>
+      </figure>
+    </div>
+
+    <div class="copy">
+      <h1>Every moment, a little more creative.</h1>
+      <p class="lead">Photography, video editing and creative tools. All in one place. Pixonical is an Android app for shooting, editing, cutting and converting your media.</p>
+      <div class="actions">
+        <!-- To release a new version, replace downloads/Pixonical.apk -->
+        <a class="btn btn-primary js-download" id="download" data-main href="https://github.com/aryaficial/pixonical-website/releases/latest/download/Pixonical.apk" type="application/vnd.android.package-archive">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0-4.5-4.5M12 14l4.5-4.5M5 20h14"/></svg>
+          Download Pixonical
+        </a>
+        <a class="btn btn-outline" href="https://github.com/aryaficial/Pixonical" target="_blank" rel="noopener noreferrer">
+          <svg class="fill" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.4 7.4 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+          GitHub · @aryaficial
+        </a>
+      </div>
+    </div>
+    <p class="status toast" id="status" role="status" hidden></p>
+  </div>
+
+  <section class="sec about" id="about">
+    <div class="wrap split">
+      <div>
+        <h2 class="reveal">One place for the things you do to a photo, a clip or a song.</h2>
+        <p class="big scrub">Pixonical is an all-in-one creative workspace for Android. It puts a photo editor, a video editor, a retro camera, audio tools and everyday media utilities behind one home screen.</p>
+      </div>
+      <div class="float-stack" data-parallax>
+        <div class="phone tilt"><img src="assets/img/screens/home.webp" width="600" height="1251" loading="lazy" alt="Pixonical home screen with editors, Digicam and quick tools"></div>
+        <span class="pill p1">Photo</span><span class="pill p2">Video</span><span class="pill p3">Audio</span><span class="pill p4">PDF</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="workspace">
+    <div class="wrap">
+      <header class="head reveal"><h2>Explore the creative workspace</h2><p>The app’s own interface, with sample pictures.</p></header>
+      <div class="feature" style="--c:#e84a9a">
+        <div class="reveal media" data-parallax><div class="phone tilt"><img src="assets/img/screens/photo.webp" width="600" height="1251" loading="lazy" alt="Pixonical photo editor with Add photo, Crop, Adjust, Filters, Effects and Text tools"></div></div>
+        <div class="reveal"><h3>Photo editor</h3><p>Open a picture and work down the toolbar. Crop it to shape, adjust it, try a filter or effect, then put text, stickers or another photo on top as layers. Undo and redo stay at the top, and export is the blue button in the corner.</p><ul class="chips"><li>Layers</li><li>Text</li><li>Stickers</li><li>Filters</li><li>Adjust</li><li>Crop</li><li>Effects</li></ul></div>
+      </div>
+      <div class="feature flip" style="--c:#14a89a">
+        <div class="reveal media" data-parallax><div class="phone tilt"><img src="assets/img/screens/video.webp" width="600" height="1251" loading="lazy" alt="Pixonical video editor with preview, timeline and editing toolbar"></div></div>
+        <div class="reveal"><h3>Video editor</h3><p>A preview on top and a timeline underneath. Add clips with the plus button, scrub with the playhead, and use the bottom toolbar for clip edits, audio, text, stickers and picture overlays. Export from the same top bar as the photo editor.</p><ul class="chips"><li>Timeline</li><li>Clips</li><li>Audio</li><li>Text</li><li>Stickers</li><li>Transitions</li><li>Overlays</li><li>Export</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec digi" id="digicam">
+    <div class="film" aria-hidden="true"></div>
+    <div class="wrap">
+      <header class="head reveal"><h2>Digicam</h2><p>Some moments deserve to outlive time. A camera inside Pixonical with looks named after the cameras and phones of another decade.</p></header>
+      <div class="digi-grid">
+        <div class="reveal media" data-parallax><div class="phone tilt"><img src="assets/img/screens/digicam.webp" width="600" height="1251" loading="lazy" alt="Digicam viewfinder with zoom, ISO, shutter, temp and hue, beauty and light controls"></div></div>
+        <div class="digi-copy reveal">
+          <h3>Controls where your thumb is</h3>
+          <p>Flash, timer, aspect ratio and grid sit above the viewfinder. Zoom, ISO, shutter, temperature and hue, beauty and light sit below it. Switch between photo and video under the frame.</p>
+          <h3>36 filters, your favourites first</h3>
+          <p>Looks such as Fuji-X, SR45, Nokia, 5S and Motorola are picked like cameras off a shelf. Tap the heart to keep one close.</p>
+          <h3>Finish the shot</h3>
+          <p>Set the strength, choose a light effect, add a border or burn in a date stamp. Reset takes you back.</p>
+          <ul class="chips"><li>Camera presets</li><li>Device-inspired looks</li><li>Strength</li><li>Light</li><li>Borders</li><li>Date stamps</li><li>Favourites</li></ul>
+        </div>
+        <div class="reveal media" data-parallax><div class="phone tilt"><img src="assets/img/screens/filters.webp" width="600" height="1251" loading="lazy" alt="Digicam filter drawer with device-inspired filters and effect controls"></div></div>
+      </div>
+      <div class="looks reveal">
+        <h3>All 36 looks</h3>
+        <p>Every camera and phone look in Digicam, passing by. Hover or press to pause.</p>
+        <div class="marquee" id="looks" role="group" aria-label="All 36 Digicam looks"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="more">
+    <div class="wrap">
+      <header class="head reveal"><h2>And the rest of the studio</h2><p>Five more workspaces, all opened from the home screen.</p></header>
+      <div class="bento" id="bento"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="tools">
+    <div class="wrap">
+      <header class="head reveal"><h2>Quick tools</h2><p>Eleven utilities for one job each. Tap one to see what goes in, what comes out and how to use it.</p></header>
+      <div class="tabs" id="tool-filter" role="group" aria-label="Filter tools"></div>
+      <div class="tool-grid" id="tool-grid"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="how">
+    <div class="wrap">
+      <header class="head reveal"><h2>How Pixonical works</h2><p>Pick a job and follow it from start to saved file.</p></header>
+      <div class="tabs" id="flow-tabs" role="group" aria-label="Choose a workflow"></div>
+      <div class="flow reveal">
+        <ol class="flow-track" id="flow-track"></ol>
+        <div class="flow-foot"><p id="flow-text" aria-live="polite"></p><button type="button" class="ghost" id="flow-play">Pause</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec safe" id="privacy">
+    <div class="wrap">
+      <header class="head reveal"><h2>Safety, privacy and permissions</h2><p>What the app touches on your phone, and how you stay in control of it.</p></header>
+      <div class="pipe reveal">
+        <svg viewBox="0 0 720 150" role="img" aria-label="You select a file, the app processes it, the result is saved">
+          <path class="wire" d="M150 60H285M435 60H570"/>
+          <circle class="dot" r="6" cy="60"/><circle class="dot d2" r="6" cy="60"/>
+          <g transform="translate(95 60)"><circle r="55"/><path d="M-18-24h24l12 12v36h-36zM6-24v12h12"/></g>
+          <g transform="translate(360 60)"><circle r="55"/><g class="gear"><circle r="16"/><path d="M0-30v10M0 20v10M-30 0h10M20 0h10M-21-21l7 7M14 14l7 7M21-21l-7 7M-14 14l-7 7"/></g></g>
+          <g transform="translate(625 60)"><circle r="55"/><path d="M-20 2l14 14 27-32"/></g>
+          <text x="95" y="143">You pick a file</text><text x="360" y="143">Pixonical processes it</text><text x="625" y="143">The result is saved</text>
+        </svg>
+        
+      </div>
+      <div class="acc" id="privacy-list"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="compatibility">
+    <div class="wrap">
+      <header class="head reveal"><h2>Compatibility and limitations</h2></header>
+      <div class="legend reveal"><span class="s-ok">Supported</span><span class="s-dev">Depends on your phone</span></div>
+      <div class="compat" id="compat"></div>
+      <div class="settings reveal">
+        <div class="phone "><img src="assets/img/screens/settings.webp" width="600" height="1251" loading="lazy" alt="Pixonical settings: photo editor, video and audio, Digicam, appearance, media and storage, performance, about and privacy"></div>
+        <div><h3>What you can change</h3><p>Settings has the default photo format and quality, video quality and H.265, audio format, where files and Digicam photos are saved, temporary files, speed or quality, keeping the screen on, and a dark, light or system theme.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec get" id="download-section">
+    <div class="wrap">
+      <div class="release reveal">
+        <img src="assets/img/logo.png" width="370" height="98" alt="Pixonical" loading="lazy">
+        <h2>Get Pixonical for Android</h2>
+        <dl id="release" hidden>
+          <div hidden><dt>Version</dt><dd data-release="version"></dd></div>
+          <div hidden><dt>APK size</dt><dd data-release="size"></dd></div>
+          <div hidden><dt>Release date</dt><dd data-release="date"></dd></div>
+          <div class="sha" hidden><dt>SHA-256</dt><dd><code data-release="sha256"></code><button type="button" class="ghost" id="sha-btn">Calculate</button></dd></div>
+        </dl>
+        <div class="get-actions">
+          <a class="btn btn-primary js-download" href="https://github.com/aryaficial/pixonical-website/releases/latest/download/Pixonical.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0-4.5-4.5M12 14l4.5-4.5M5 20h14"/></svg>Download Pixonical</a>
+          <a class="btn btn-outline" href="https://github.com/aryaficial/Pixonical" target="_blank" rel="noopener noreferrer">GitHub · @aryaficial</a>
+        </div>
+      </div>
+      <div class="acc install reveal">
+        <details open><summary>How to install the APK</summary><div><ol>
+          <li>Tap Download Pixonical on your Android phone.</li>
+          <li>Open the file from your notifications or your Downloads folder.</li>
+          <li>If Android asks, allow your browser or file manager to install unknown apps. The wording varies by phone.</li>
+          <li>Tap Install, then Open.</li>
+          <li>You can switch the unknown-apps permission off again afterwards.</li>
+        </ol></div></details>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <a class="btn btn-primary dock js-download" href="https://github.com/aryaficial/pixonical-website/releases/latest/download/Pixonical.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0-4.5-4.5M12 14l4.5-4.5M5 20h14"/></svg>Download Pixonical</a>
+
+  <div class="download-modal" id="download-modal" role="dialog" aria-modal="true" aria-labelledby="download-modal-title" aria-describedby="download-modal-description" hidden>
+    <div class="download-dialog">
+      <button class="download-close" type="button" aria-label="Close" data-close-download>×</button>
+      <div class="download-modal-mark" aria-hidden="true">↓</div>
+      <p class="download-eyebrow">A quick note before downloading</p>
+      <h2 id="download-modal-title">Installing an APK</h2>
+      <p id="download-modal-description" class="download-intro">Pixonical is distributed directly as an APK, outside the Google Play Store. Android may show a Google Play Protect warning because the app was downloaded from outside Play or hasn't been scanned by Play Protect.</p>
+      <div class="download-warning">
+        <strong>About the Play Protect warning</strong>
+        <p>This warning does not automatically mean an app is harmful. Only continue if you trust the source and intended to download Pixonical. If Play Protect specifically identifies the app as harmful, do not proceed.</p>
+      </div>
+      <div class="download-steps">
+        <strong>How to download and install</strong>
+        <ol>
+          <li>Tap <b>Download APK</b> below and wait for the download to finish.</li>
+          <li>Open <b>Pixonical.apk</b> from your notification or the Downloads folder.</li>
+          <li>If prompted, allow your browser or file manager to install unknown apps.</li>
+          <li>Review the Android prompt and tap <b>Install</b>.</li>
+          <li>Once installed, open Pixonical. You can turn off the install permission afterwards.</li>
+        </ol>
+      </div>
+      <div class="download-modal-actions">
+        <span class="download-wait" aria-live="polite">Download available in <b id="download-countdown">5</b>s</span>
+        <a class="btn btn-primary download-confirm" id="download-confirm" href="https://github.com/aryaficial/pixonical-website/releases/latest/download/Pixonical.apk" aria-disabled="true">Please wait 5 seconds</a>
+      </div>
+      <button class="download-cancel" type="button" data-close-download>Maybe later</button>
+    </div>
+  </div>
+
+  <footer class="footer">Made with creativity. © Pixonical</footer>
+</body>
+</html>

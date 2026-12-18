@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<style>
+.f{animation:fl 3.6s ease-in-out infinite}.p{animation:pu 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.d{stroke-dasharray:5 7;animation:da 1.2s linear infinite}.b{animation:ba 1.3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.k{animation:bl 3s ease-in-out infinite}.s{animation:sc 3.4s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-6px)}}@keyframes pu{50%{transform:scale(.78)}}@keyframes da{to{stroke-dashoffset:-24}}
+@keyframes ba{50%{transform:scaleY(.35)}}@keyframes bl{50%{opacity:.08}}@keyframes sc{50%{transform:translateX(62px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect x="12" y="38" width="24" height="44" rx="5" stroke="#f08030" stroke-width="2" /><rect x="42" y="38" width="24" height="44" rx="5" stroke="#f08030" stroke-width="2" /><rect x="72" y="38" width="24" height="44" rx="5" stroke="#f08030" stroke-width="2" /><path class="d" d="M103 60H135" stroke="#f08030" stroke-width="2"/><path d="M132 53l8 7-8 7" stroke="#f08030" stroke-width="2"/><rect x="146" y="38" width="10" height="44" rx="3" fill="#f08030" class="k" style="animation-delay:0.0s"/><rect x="160" y="38" width="10" height="44" rx="3" fill="#f08030" class="k" style="animation-delay:0.3s"/><rect x="174" y="38" width="10" height="44" rx="3" fill="#f08030" class="k" style="animation-delay:0.6s"/><rect x="188" y="38" width="10" height="44" rx="3" fill="#f08030" class="k" style="animation-delay:0.8999999999999999s"/><rect x="202" y="38" width="10" height="44" rx="3" fill="#f08030" class="k" style="animation-delay:1.2s"/><rect x="216" y="38" width="10" height="44" rx="3" fill="#f08030" class="k" style="animation-delay:1.5s"/></svg>

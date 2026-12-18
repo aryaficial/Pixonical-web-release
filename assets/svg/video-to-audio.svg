@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<style>
+.f{animation:fl 3.6s ease-in-out infinite}.p{animation:pu 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.d{stroke-dasharray:5 7;animation:da 1.2s linear infinite}.b{animation:ba 1.3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.k{animation:bl 3s ease-in-out infinite}.s{animation:sc 3.4s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-6px)}}@keyframes pu{50%{transform:scale(.78)}}@keyframes da{to{stroke-dashoffset:-24}}
+@keyframes ba{50%{transform:scaleY(.35)}}@keyframes bl{50%{opacity:.08}}@keyframes sc{50%{transform:translateX(62px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect x="12" y="26" width="86" height="68" rx="8" stroke="#9b5de5" stroke-width="2" /><path d="M44 42v36l30-18z" fill="#9b5de5"/><path class="d" d="M103 60H135" stroke="#9b5de5" stroke-width="2"/><path d="M132 53l8 7-8 7" stroke="#9b5de5" stroke-width="2"/><rect class="b" style="animation-delay:0.00s" x="154" y="46.0" width="5" height="28" rx="2.5" fill="#9b5de5"/><rect class="b" style="animation-delay:0.11s" x="164" y="34.0" width="5" height="52" rx="2.5" fill="#9b5de5"/><rect class="b" style="animation-delay:0.22s" x="174" y="41.0" width="5" height="38" rx="2.5" fill="#9b5de5"/><rect class="b" style="animation-delay:0.33s" x="184" y="27.0" width="5" height="66" rx="2.5" fill="#9b5de5"/><rect class="b" style="animation-delay:0.44s" x="194" y="38.0" width="5" height="44" rx="2.5" fill="#9b5de5"/><rect class="b" style="animation-delay:0.55s" x="204" y="31.0" width="5" height="58" rx="2.5" fill="#9b5de5"/><rect class="b" style="animation-delay:0.66s" x="214" y="45.0" width="5" height="30" rx="2.5" fill="#9b5de5"/></svg>

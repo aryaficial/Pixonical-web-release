@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<style>
+.f{animation:fl 3.6s ease-in-out infinite}.p{animation:pu 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.d{stroke-dasharray:5 7;animation:da 1.2s linear infinite}.b{animation:ba 1.3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.k{animation:bl 3s ease-in-out infinite}.s{animation:sc 3.4s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-6px)}}@keyframes pu{50%{transform:scale(.78)}}@keyframes da{to{stroke-dashoffset:-24}}
+@keyframes ba{50%{transform:scaleY(.35)}}@keyframes bl{50%{opacity:.08}}@keyframes sc{50%{transform:translateX(62px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><text class="k" style="animation-delay:0.00s" x="120" y="24" fill="#a98bff" font-family="monospace" font-size="15" text-anchor="middle" letter-spacing="3">:+*##*+:</text><text class="k" style="animation-delay:0.22s" x="120" y="41" fill="#a98bff" font-family="monospace" font-size="15" text-anchor="middle" letter-spacing="3">+#@@@@@@#+</text><text class="k" style="animation-delay:0.44s" x="120" y="58" fill="#a98bff" font-family="monospace" font-size="15" text-anchor="middle" letter-spacing="3">#@ o  o @#</text><text class="k" style="animation-delay:0.66s" x="120" y="75" fill="#a98bff" font-family="monospace" font-size="15" text-anchor="middle" letter-spacing="3">#@  __  @#</text><text class="k" style="animation-delay:0.88s" x="120" y="92" fill="#a98bff" font-family="monospace" font-size="15" text-anchor="middle" letter-spacing="3">+#@@@@@@#+</text><text class="k" style="animation-delay:1.10s" x="120" y="109" fill="#a98bff" font-family="monospace" font-size="15" text-anchor="middle" letter-spacing="3">:+*##*+:</text></svg>

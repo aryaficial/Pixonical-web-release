@@ -1,0 +1,2 @@
+Put your app in this folder and name it:  Pixonical.apk
+That is all. The website does the rest.
